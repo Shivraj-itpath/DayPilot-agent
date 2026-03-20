@@ -89,7 +89,7 @@ def parse_email(service, msg_id):
             "sender": sender,
             "subject": subject,
             "date": date,
-            "body": body[:5000]  # Limit to 5000 chars to save tokens
+            "body": body[:1500]  # Limit to 1500 chars to save tokens
         }
 
     except Exception as e:
