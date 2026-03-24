@@ -86,6 +86,7 @@ def parse_email(service, msg_id):
         body = extract_body(msg["payload"])
 
         return {
+            "id": msg_id,
             "sender": sender,
             "subject": subject,
             "date": date,
